@@ -236,3 +236,7 @@ body.royal{background:var(--navy-deep)}
 [lang="en"] .rabs b{font-size:clamp(.95rem,1.1vw,1.1rem);letter-spacing:.02em}
 @media (max-width:600px){.rabs li{flex-basis:46%}}
 .rabs--only{margin-top:0}
+
+/* English principle titles are longer: keep them inside the card */
+[lang="en"] .prin{grid-template-columns:minmax(0,1fr)}
+[lang="en"] .prin b{font-size:clamp(1rem,1.28vw,1.35rem);letter-spacing:.01em}
